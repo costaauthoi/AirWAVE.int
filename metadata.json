@@ -1,0 +1,8 @@
+
+{
+  "name": "AIRWAVE Logistics & Import",
+  "description": "Premium China-to-Bangladesh import and sourcing solutions. AIRWAVE: Your trusted partner for global trade.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
